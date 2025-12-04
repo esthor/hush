@@ -1,3 +1,5 @@
+This fork's purpose is to understand the hush codebase and to figure out how to update support for more websites, etc. that are present in the open issues on the main repo. We'll use CodeRabbit to assist with this.
+
 <div align="center">
   <a href="https://oblador.github.io/hush/"><img src="https://user-images.githubusercontent.com/378279/102943111-6dfe0500-44b7-11eb-9e9a-1c77d53a04ab.png" width="256" height="256"></a>
   <h1>Hush</h1>
